@@ -1,0 +1,26 @@
+﻿<Window x:Class="pr10_buket_cvetov_ez.OrderWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:pr10_buket_cvetov_ez"
+        mc:Ignorable="d"
+        Title="Оформление заказа" Height="330" Width="360" WindowStartupLocation="CenterScreen">
+    <StackPanel Margin="15">
+        <TextBlock Text="ФИО:"/>
+        <TextBox x:Name="poleFio" Margin="0,2,0,8"/>
+
+        <TextBlock Text="Телефон (+7 XXX XXX-XX-XX):"/>
+        <TextBox x:Name="poleTelefon" Margin="0,2,0,8"/>
+
+        <TextBlock Text="Адрес (ул. [улица], д. [дом], кв. [квартира]):"/>
+        <TextBox x:Name="poleAdres" Margin="0,2,0,5"/>
+
+        <CheckBox x:Name="flagNetKvartiry" Content="нет квартиры" Margin="0,0,0,10"/>
+
+        <TextBlock Text="Время доставки:"/>
+        <TextBox x:Name="poleVremya" Margin="0,2,0,15"/>
+
+        <Button Content="Отправить заказ" Height="30" Click="Sohranit_Click"/>
+    </StackPanel>
+    </Window>
